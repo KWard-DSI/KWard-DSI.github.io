@@ -23,7 +23,7 @@ avatar_image: /img/Headshot square v3.jpg
 #-------------------------------
 # Contact links
 linkedln: "https://www.linkedin.com/in/kylie-w-43a4a373/#" # Add your linkedln handle
-github: "https://github.com/KWard-DSI/KWard-DSI.github.io#"  # Add your github handle
+github: "https://kward-dsi.github.io/#"  # Add your github handle
 
 paginate: 6
 paginate_path: "/page/:num"
