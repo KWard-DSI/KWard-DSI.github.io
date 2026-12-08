@@ -15,7 +15,7 @@ url: "" # the base hostname & protocol for your site, e.g. http://example.com
 
 #-------------------------------
 # About Section
-subtitle: Data Science <span style="color:#f58506"> Portfolio </span>
+subtitle: Data Science <span style="color:#1BA1DB"> Portfolio </span>
 location: "Hamilton, NZ"
 resume_url: /docs/Kylie Ward - Resume.pdf
 avatar_image: /img/Headshot square v3.jpg
