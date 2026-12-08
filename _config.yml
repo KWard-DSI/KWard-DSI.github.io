@@ -9,13 +9,13 @@ plugins:
 #-------------------------------
 # General Site Settings
 title: Kylie Ward
-description: "Hi I'm Kylie, and I'm a Data Scientist.  My portfolio focuses on interesting projects I've recently undertaken, with a strong emphasis on business impact. Please visit my Github & LinkedIn pages (or download my Resume) by using the links below!"
+description: "I love solving the puzzle. Across nearly 30 years in manufacturing supply chains, I have streamlined processes, automated or removed non-value-add work, and asked the question that matters most: what data do we need to make better business decisions? Now I am making that my full-time focus through data analytics, so planners have the right tools, managers have the right insights, and the business has a stronger bottom line.. Please visit my Github & LinkedIn pages (or download my Resume) by using the links below!"
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "" # the base hostname & protocol for your site, e.g. http://example.com
 
 #-------------------------------
 # About Section
-subtitle: Data Science <span style="color:#1BA1DB"> Portfolio </span>
+subtitle: Data Analytics & Data Science <span style="color:#1BA1DB"> Portfolio </span>
 location: "Hamilton, NZ"
 resume_url: /docs/Kylie Ward - Resume.pdf
 avatar_image: /img/Headshot square v3.jpg
