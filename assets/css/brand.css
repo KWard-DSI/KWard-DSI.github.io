@@ -1,0 +1,226 @@
+/* =====================================================================
+   Kylie Ward personal brand: "Guideline" style
+   Overrides for the analytics-link remote theme. Loaded after main.css.
+   Navy #152A54 · Sky #1BA1DB · Sky text #0B76A8 · Ink #0E1A33
+   Slate #5A6478 · Cloud #EEF3F8 · Line #D3DBE7 · Font: Calibri / Carlito
+   ===================================================================== */
+
+/* ---------- Base ---------- */
+body {
+  font-family: Calibri, Carlito, 'Segoe UI', Arial, sans-serif;
+  font-size: 17px;
+  color: #0E1A33;
+  background: #EEF3F8;
+}
+
+h1, h2, h3, h4, h5, h6,
+.header-title, .header-subtitle, .header-tagline {
+  font-family: Calibri, Carlito, 'Segoe UI', Arial, sans-serif;
+}
+
+a { color: #0B76A8; }
+a:hover { color: #152A54; }
+
+*::selection { color: #0E1A33; background-color: #84CEEE; }
+
+blockquote { border-left-color: #1BA1DB; }
+
+hr { background-color: #D3DBE7; }
+
+/* ---------- Header ---------- */
+.header {
+  background: #152A54 url("../../img/brand/header-chart.svg") no-repeat right bottom;
+  background-size: auto 85%;
+}
+
+.header-box { color: #FFFFFF; }
+
+/* Profile photo: soft grey ring framed by a subtle navy outer ring */
+.header-avatar {
+  border: 5px solid #B4BCCE;
+  box-shadow: 0 0 0 8px #204079;
+}
+
+.header-title {
+  font-weight: 700;
+  color: #FFFFFF;
+}
+
+.header-subtitle {
+  color: #FFFFFF;
+  border-bottom: 3px solid #1BA1DB;
+  padding-bottom: 8px;
+}
+
+.header-tagline { color: #C9D6EE; }
+
+.menu-links .list-reset .item .item-link { color: #FFFFFF; }
+.menu-links .list-reset .item .item-link i { color: #1BA1DB; }
+.menu-links .list-reset .item .item-link:hover { color: #84CEEE; }
+
+@media only screen and (max-width: 480px) {
+  .header-subtitle { border-bottom: 2px solid #1BA1DB; }
+}
+
+/* ---------- Post cards (home page) ---------- */
+.article .article-box {
+  background: #FFFFFF;
+  border-bottom: none;
+  border-radius: 14px;
+  padding-bottom: 22px;
+}
+
+.article .article-head { background: #152A54; }
+
+.article .article-image { box-shadow: none; }
+
+.article .article-content { padding: 0 22px; }
+
+.article .article-content .article-info .article-date { color: #5A6478; }
+
+.article .article-content .article-info .article-tag .tag {
+  color: #0B76A8;
+  border: 1.5px solid #1BA1DB;
+  border-radius: 6px;
+}
+
+.article .article-content .article-info .article-tag .tag:hover {
+  background: #1BA1DB;
+  color: #0E1A33;
+}
+
+.article .article-content .article-title a {
+  color: #152A54;
+  font-weight: 700;
+}
+
+.article .article-content .article-title a:hover { color: #0B76A8; }
+
+.article .article-content .article-excerpt { color: #5A6478; }
+
+/* ---------- Single post pages ---------- */
+.post-image-box,
+.post-image { background-color: #152A54; }
+
+.post-head,
+.post-content {
+  background: #FFFFFF;
+}
+
+.post-content {
+  box-shadow: none;
+  border-radius: 14px;
+}
+
+.post-head,
+.post-body { border-bottom-color: #D3DBE7; }
+
+.post-head .post-title {
+  color: #152A54;
+  font-weight: 700;
+}
+
+.post-head .post-time span { color: #5A6478; }
+
+.post-head .post-tag .tag {
+  color: #0B76A8;
+  border-color: #1BA1DB;
+  border-radius: 6px;
+}
+
+.post-head .post-tag .tag:hover {
+  background: #1BA1DB;
+  color: #0E1A33;
+}
+
+.post-share .share-item a { color: #0B76A8; }
+
+.prev, .next {
+  background-color: #152A54;
+  color: #FFFFFF;
+  border-radius: 10px;
+}
+
+.prev:hover, .next:hover { background: #20407A; color: #FFFFFF; }
+
+.prev .post-nav-title, .next .post-nav-title { color: #FFFFFF; }
+
+.prev:hover .post-nav-title, .next:hover .post-nav-title { color: #84CEEE; }
+
+.disabled { color: rgba(14, 26, 51, 0.4); }
+
+.comments { background: #FFFFFF; }
+
+/* ---------- Tables (in posts) ---------- */
+table { color: #0E1A33; border-color: #D3DBE7; }
+table th { background-color: #152A54; color: #FFFFFF; border-color: #D3DBE7; }
+table td { border-color: #D3DBE7; }
+table tr { background-color: #FFFFFF; }
+table tr:nth-child(even) { background-color: #EEF3F8; }
+table tr:hover { background-color: #CDEBF8; }
+
+/* ---------- Pagination ---------- */
+.pagination .pagination-list .older-posts .older-link,
+.pagination .pagination-list .previous-posts .previous-link,
+.pagination .pagination-list .newer-posts .newer-link {
+  color: #FFFFFF;
+  background: #152A54;
+  border-radius: 10px;
+}
+
+.pagination .pagination-list .older-posts .older-link:hover,
+.pagination .pagination-list .previous-posts .previous-link:hover,
+.pagination .pagination-list .newer-posts .newer-link:hover {
+  background: #20407A;
+}
+
+/* ---------- Tags page ---------- */
+.tags-list .tags-link {
+  color: #152A54;
+  background: #FFFFFF;
+  border: 1.5px solid #D3DBE7;
+}
+
+.tags-list .tags-link:hover {
+  color: #0E1A33;
+  background: #1BA1DB;
+  border-color: #1BA1DB;
+}
+
+.tags-title { color: #152A54; }
+
+/* ---------- Footer ---------- */
+.footer { background: #152A54; }
+
+.footer-top { border-bottom-color: #2A3F6B; }
+
+.footer-top .logo-text {
+  display: inline-flex;
+  align-items: center;
+  color: #FFFFFF;
+  letter-spacing: 3px;
+}
+
+.footer-top .logo-text::before {
+  content: "";
+  display: inline-block;
+  width: 28px;
+  height: 28px;
+  margin-right: 12px;
+  background: url("../../img/brand/logo-mark-circle-sky.svg") no-repeat center / contain;
+}
+
+.footer-top .logo-text:hover { color: #84CEEE; }
+
+.footer-top .top {
+  background-color: #20407A;
+  border-color: #20407A;
+  color: #FFFFFF;
+}
+
+.footer-bottom .copyright p,
+.footer-bottom .copyright p a,
+.footer-bottom .footer-social ul li a { color: #C9D6EE; }
+
+.footer-bottom .copyright p a:hover,
+.footer-bottom .footer-social ul li a:hover { color: #84CEEE; }
