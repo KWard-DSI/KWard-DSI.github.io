@@ -1,1 +1,55 @@
+// Kylie Ward brand colours: overrides the analytics-link theme's _sass/0-settings/_colors.scss
+// Main Colors
+$primary-color: #1BA1DB;     // brand Sky (links, buttons, accents)
+$secondary-color: #22B573;   // brand Growth Green
+$highlight: #84CEEE;         // brand Sky Light
+$text: #EEF3F8;              // brand Cloud (body text on dark)
+$gray-blue: #7A86A3;         // navy tint
+$white: #ffffff;
+$light-white: #FFFFFF;       // header text and underline
+$black: #152A54;             // brand Navy (header band)
+$lighten-black: #1D396D;     // navy tone
+$blue-black: #0E1A33;        // brand Ink (page background)
+$blue-darken: #0E1A33;       // brand Ink
+$green-darken: #1D396D;      // navy tone
+$danger: #e02f40;
+$success: #34a74e;
 
+
+// Background Colors
+$background: $blue-black;
+
+// Body Color
+$body-color: $text;
+
+// Headings
+$heading-font-color: #152A54; // brand Navy
+
+// Links
+$link-color: $primary-color;
+$link-color-hover: lighten($link-color, 15%);
+
+// Button
+$button-color: #0E1A33;       // brand Ink: never white text on Sky
+$button-background-color: $primary-color;
+
+// Border
+$border-color: #44557A;      // navy tint
+
+/* syntax highlighting (base16) */
+$base00: #263238 !default;
+$base01: #2e3c43 !default;
+$base02: #314549 !default;
+$base03: #546e7a !default;
+$base04: #b2ccd6 !default;
+$base05: #eeffff !default;
+$base06: #eeffff !default;
+$base07: #ffffff !default;
+$base08: #f07178 !default;
+$base09: #f78c6c !default;
+$base0a: #ffcb6b !default;
+$base0b: #c3e88d !default;
+$base0c: #89ddff !default;
+$base0d: #82aaff !default;
+$base0e: #c792ea !default;
+$base0f: #ff5370 !default;
